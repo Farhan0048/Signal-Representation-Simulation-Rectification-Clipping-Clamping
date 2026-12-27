@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "The project license requires a citation in publications that reuse the covered material or report results generated with it."
+authors:
+  - family-names: Hamid
+    given-names: Farhan
+title: "Signal Representation Simulation Rectification Clipping Clamping"
+url: "https://github.com/Farhan0048/Signal-Representation-Simulation-Rectification-Clipping-Clamping"
+preferred-citation:
+  type: software
+  authors:
+    - family-names: Hamid
+      given-names: Farhan
+  title: "Signal Representation Simulation Rectification Clipping Clamping"
+  year: 2024
+  url: "https://github.com/Farhan0048/Signal-Representation-Simulation-Rectification-Clipping-Clamping"
